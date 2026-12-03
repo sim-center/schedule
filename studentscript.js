@@ -168,7 +168,6 @@ document.addEventListener('DOMContentLoaded', function () {
             row.innerHTML = `
 				<td>${item['datentime']}</td> 
 				<td>${item['Время']}</td>
-				<td>${item['ППС']}</td>
 				<td>${item['каб']}</td>
 				<td>${item['№ гр.']}</td>
 				<td>${item['Тема']}</td>
